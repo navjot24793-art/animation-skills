@@ -1,0 +1,9 @@
+{
+  "name": "animation-skills",
+  "version": "0.1.0",
+  "description": "Dependency-free procedural animation helpers and notes for code-rendered 3D shorts",
+  "type": "module",
+  "license": "MIT",
+  "author": "navjot24793-art",
+  "scripts": { "test": "node tests/run-all.js" }
+}
